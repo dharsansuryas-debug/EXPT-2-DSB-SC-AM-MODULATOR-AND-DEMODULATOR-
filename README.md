@@ -41,10 +41,17 @@ after demodulation.
 # TABULATION
 
 
+
+
 # CALCULATION
 
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/d54254f6-9ef1-47ad-b530-18b0b8d37e16" />
+
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/0e6d2ab3-37c0-4aaf-ad30-15a689abdde6" />
 
 # MODEL GRAPH
 
-# RESULT
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/cc619d7a-9cab-4ce9-9a4a-918396190a23" />
 
+# RESULT
+Simulation of DSB-SC AM modulator and demodulator using SCILAB is verified.
